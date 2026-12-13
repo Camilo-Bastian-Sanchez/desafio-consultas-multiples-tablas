@@ -2,7 +2,7 @@
 
 **Desafío Latam** · Estudiante: Camilo Sánchez
 
-Video: [Ver en YouTube](PEGA_AQUI_EL_LINK_DEL_VIDEO)
+Video: [Ver en YouTube]((https://youtu.be/Kt9PYYLS2ZA))
 
 ## Descripción
 
